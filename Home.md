@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Iikka-Matti Paakki
+* Paaii - Iikka
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
